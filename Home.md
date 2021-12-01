@@ -1,3 +1,3 @@
 Welcome to the LearnWebhookTest wiki!
 
-Testing Azure webhooks
+Testing Webhook
